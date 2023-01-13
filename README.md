@@ -142,3 +142,5 @@ You can show your support via:
 </a>
 
 ⭐ **Drop a star if you find this useful!**
+
+- [2023-01-13] docs: add note about experiment — 2023-01-13

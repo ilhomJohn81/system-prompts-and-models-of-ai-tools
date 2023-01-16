@@ -146,3 +146,5 @@ You can show your support via:
 - [2023-01-13] docs: add note about experiment — 2023-01-13
 
 - [2023-01-16] chore: refresh examples — 2023-01-16
+
+- [2023-01-16] docs: add note about experiment — 2023-01-16

@@ -156,3 +156,5 @@ You can show your support via:
 - [2023-01-20] docs: add note about experiment — 2023-01-20
 
 - [2023-01-20] chore(docs): update README — 2023-01-20
+
+- [2023-01-23] fix: small typo in docs — 2023-01-23

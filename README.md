@@ -160,3 +160,5 @@ You can show your support via:
 - [2023-01-23] fix: small typo in docs — 2023-01-23
 
 - [2023-01-27] chore(docs): update README — 2023-01-27
+
+- [2023-01-27] chore(docs): update README — 2023-01-27

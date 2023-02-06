@@ -166,3 +166,5 @@ You can show your support via:
 - [2023-01-27] chore: refresh examples — 2023-01-27
 
 - [2023-02-06] fix: small typo in docs — 2023-02-06
+
+- [2023-02-06] chore: refresh examples — 2023-02-06

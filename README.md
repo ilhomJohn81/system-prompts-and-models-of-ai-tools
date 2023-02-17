@@ -178,3 +178,5 @@ You can show your support via:
 - [2023-02-08] chore(docs): update README — 2023-02-08
 
 - [2023-02-09] docs: add note about experiment — 2023-02-09
+
+- [2023-02-17] fix: small typo in docs — 2023-02-17

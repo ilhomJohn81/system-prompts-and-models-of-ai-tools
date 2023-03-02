@@ -194,3 +194,5 @@ You can show your support via:
 - [2023-02-23] chore(docs): update README — 2023-02-23
 
 - [2023-03-02] fix: small typo in docs — 2023-03-02
+
+- [2023-03-02] chore(docs): update README — 2023-03-02

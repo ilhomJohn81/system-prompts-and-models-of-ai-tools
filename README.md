@@ -200,3 +200,5 @@ You can show your support via:
 - [2023-03-02] fix: small typo in docs — 2023-03-02
 
 - [2023-03-06] chore: refresh examples — 2023-03-06
+
+- [2023-03-06] docs: add note about experiment — 2023-03-06

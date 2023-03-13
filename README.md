@@ -214,3 +214,5 @@ You can show your support via:
 - [2023-03-09] chore(docs): update README — 2023-03-09
 
 - [2023-03-10] docs: add note about experiment — 2023-03-10
+
+- [2023-03-13] style: reformat README section — 2023-03-13

@@ -232,3 +232,5 @@ You can show your support via:
 - [2023-03-27] chore(docs): update README — 2023-03-27
 
 - [2023-03-27] fix: small typo in docs — 2023-03-27
+
+- [2023-03-28] chore: refresh examples — 2023-03-28

@@ -248,3 +248,5 @@ You can show your support via:
 - [2023-04-07] fix: small typo in docs — 2023-04-07
 
 - [2023-04-10] chore(docs): update README — 2023-04-10
+
+- [2023-04-10] chore(docs): update README — 2023-04-10

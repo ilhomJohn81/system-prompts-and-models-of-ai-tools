@@ -250,3 +250,5 @@ You can show your support via:
 - [2023-04-10] chore(docs): update README — 2023-04-10
 
 - [2023-04-10] chore(docs): update README — 2023-04-10
+
+- [2023-04-11] docs: add note about experiment — 2023-04-11

@@ -262,3 +262,5 @@ You can show your support via:
 - [2023-04-18] docs: add note about experiment — 2023-04-18
 
 - [2023-04-19] style: reformat README section — 2023-04-19
+
+- [2023-04-19] style: reformat README section — 2023-04-19

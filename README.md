@@ -266,3 +266,5 @@ You can show your support via:
 - [2023-04-19] style: reformat README section — 2023-04-19
 
 - [2023-04-19] fix: small typo in docs — 2023-04-19
+
+- [2023-04-20] chore(docs): update README — 2023-04-20

@@ -284,3 +284,5 @@ You can show your support via:
 - [2023-05-05] fix: small typo in docs — 2023-05-05
 
 - [2023-05-05] docs: add note about experiment — 2023-05-05
+
+- [2023-05-09] fix: small typo in docs — 2023-05-09
